@@ -19,3 +19,4 @@ View your app in AI Studio: https://ai.studio/apps/8bcdf7a3-1068-48f4-b3d4-925d6
 3. Run the app:
    `npm run dev`
 "# beauty-ai" 
+"# beauty-ai" 
